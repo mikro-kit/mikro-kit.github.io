@@ -4,6 +4,10 @@
   margin-bottom: 64 * $to-rems + rem;
   padding: 28 * $to-rems + rem;
 
+  .col-4 {
+    min-width: 0;
+  }
+
   &__content {
     padding: 48 * $to-rems + rem 0 0;
 
@@ -23,7 +27,9 @@
   &__img {
     border-radius: 50%;
     box-shadow: 0 2px 4px $shadow-grey;
+    aspect-ratio: 1 / 1;
     height: auto;
+    object-fit: cover;
     width: 100%;
 
     &-padding {
@@ -70,13 +76,30 @@
     }
   }
 
+  // Neben dem Bild muss das längste Titelwort in die Textspalte passen,
+  // sonst rutscht der ganze Text unter das Bild.
   &__title {
     font-size: 32 * $to-rems + rem;
     line-height: 32 * $to-rems + rem;
 
+    @media screen and (min-width: $breakpoint-phone-landscape + 0px) {
+      font-size: 26 * $to-rems + rem;
+      line-height: 30 * $to-rems + rem;
+    }
+
     @media screen and (min-width: $breakpoint-tablet-portrait + 0px) {
       font-size: 64 * $to-rems + rem;
       line-height: 64 * $to-rems + rem;
+    }
+
+    @media screen and (min-width: $breakpoint-tablet-landscape + 0px) {
+      font-size: 34 * $to-rems + rem;
+      line-height: 40 * $to-rems + rem;
+    }
+
+    @media screen and (min-width: $breakpoint-desktop-big + 0px) {
+      font-size: 42 * $to-rems + rem;
+      line-height: 48 * $to-rems + rem;
     }
   }
 }

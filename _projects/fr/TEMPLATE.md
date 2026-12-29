@@ -7,6 +7,7 @@ quote: Template Quote
 speaker: Template Speaker
 year: 2018
 location: Théâtre Benno Besson, Yverdon-les-Bains
+slideshow: false # true = Projekt erscheint in der Diashow auf der Startseite
 published: FALSE
 ---
 

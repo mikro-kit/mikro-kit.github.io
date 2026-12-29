@@ -46,10 +46,10 @@ var turbotron = (function() {
     // Erzeugt ein Array mit den Werten für transform: translateX()
     // - index - 1 ergibt [-1, 0, 1, 2, etc.]
     // - * -1 damit die Werte zum Verschieben negativ sind
-    // - (Math.round etc.) teilt die Breite (100%) durch die Anzahl der Objekte
-    // 10000 & / 100 sorgen für Werte mit 2 Dezimalstellen
+    // - teilt die Breite (100%) durch die Anzahl der Objekte; ungerundet,
+    //   weil sich Rundungsfehler sonst pro Slide aufsummieren
     offsets = Array.apply(null, {length: turbotronLength}).map(function(value, index) {
-      return (index - 1) * -1 * (Math.round(10000 / turbotronLength) / 100);
+      return (index - 1) * -1 * (100 / turbotronLength);
     });
     automateSlides();
     addEventListeners();

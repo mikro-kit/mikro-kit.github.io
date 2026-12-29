@@ -4,17 +4,13 @@ title: Aktuell
 lang: de
 ref: aktuell
 permalink: /de/
-redirect_from:
-  - /
 ---
 # Die Kompanie mikro-kit
 vereint franko-schweizer und Berliner Künstler\*innen. Unser gemeinsames Ziel ist es, gesellschaftlichen Phänomenen nachzuspüren, indem wir individuelle Lebenswege, singuläre Situationen und Mikrokosmen beleuchten und auf die Bühne bringen. Unsere Arbeitsweise ist mehrsprachig, kollektiv und von dem Anspruch geprägt, einen multiperspektivischen Blick auf die Welt zu werfen. Indem wir literarische Texte mit dokumentarischem und (auto-) biografischem Material in Perspektive setzen, machen wir uns die Vielstimmigkeit des Theaters zunutze, um zu hinterfragen, was uns umgibt, und zu ergründen, was sein könnte.  
 
 
-**Aktuell** zeigen wir das Solostück **Trafiqué Désir**. Es wird ein letztes Mal in dieser Saison **am Freitag, den 18. Juli um 20 Uhr in der Galerie Zeitzone, Adelbertstraße 79, Berlin-Kreuzberg** aufgeführt.
-Die Performerin Hélisenne Lestringant verbindet Burlesque, Absurdes und Drag Kinging, um angesichts der Angst vor Alter und Tod, unseren Zugang zum Glück zu erforschen.
+**Zurzeit** arbeiten wir an zwei Inszenierungen, die jeweils am 29. Januar im [Ballhaus Ost in Berlin](https://www.ballhausost.de/produktion/mehr-als-eine-frau/?pos=818) und am 17. März im [Théâtre de Vidy in Lausanne](https://billetterie.vidy.ch/selection/event/date?productId=10229310565450) Premiere feiern. Auf unserem [Instagram-Kanal](https://www.instagram.com/compagnie_mikrokit/) bekommt ihr laufend aktuelle Infos über die Projekte!
 
+**Épitaphe/Fiction** von Moanda Daddy Kamono feiert am 17. März am Théâtre de Vidy in Lausanne Premiere, doch wir laden euch jetzt schon zu einer offenen Probe am Freitag, den 15. Januar um 19:00 Uhr am Théâtre de Vidy in Lausanne herzlich ein. [Kostenlose Tickets für die offene Probe](https://vidy.ch/fr/evenement/repetition-ouverte-de-epitaphe-fiction-bande-son-dune-generation/) sind über diesen Link erhältlich. Reguläre [Tickets für die Vorstellungen](https://billetterie.vidy.ch/selection/event/date?productId=10229310565450) sind ebenfalls bereits erhältlich.
 
-**Demnächst** präsentiert Magali Tosato das Stück **Slow-motion am 23. August 2025 um 18 Uhr beim Festival di Narrazione in Arzo im Tessin**.
-In einem großen Garten, kommen Menschen die sich im Asylverfahren befinden mit Mitglieder:innen lokaler Vereine zusammen – für eine Reise, die unsere Wahrnehmung von Raum und Zeit verschiebt, unsere Erwartungen herausfordert und neue Formen des Miteinanders erprobt
-
+**Mehr als eine Frau**, eine Zusammenarbeit vom mikro-kit Kollektiv, Théa Etcetera und der Obertunte, feiert am 29. Januar am Ballhaus Ost in Berlin Premiere. [Tickets für die Vorstellungen](https://www.ballhausost.de/produktion/mehr-als-eine-frau/?pos=818) sind über diesen Link erhältlich.

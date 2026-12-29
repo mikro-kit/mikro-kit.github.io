@@ -27,3 +27,4 @@ mikro-kit.github.io
 ~~4. Bilder einfügen unter `assets/images/projects/<ref aus dem Projekt>`~~
 4. Bilder bei Contentful hochladen über die Content-API die Image-URL bekommen und im Front-Matter einfügen
 5. Alles da? Dann in der Projektseite die letzte Zeile im Front Matter (`published: FALSE`) löschen.
+6. Soll das Projekt in der Diashow auf der Startseite erscheinen? Dann im Front Matter `slideshow: true` setzen (jeweils in der DE- und der FR-Datei). Ohne diese Zeile oder mit `false` erscheint es nur in der Projektübersicht.

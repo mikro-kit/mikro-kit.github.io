@@ -1,44 +1,46 @@
 ---
-title: Wandeln_eine DRAGische Verwanderung
-subtitle: Stückentwicklung
+title: "wandeln — eine DRAGische Verwanderung"
+subtitle: Queer-feministische Satire
 ref: pr-wandeln
-image-url: https://images.ctfassets.net/mhi86m0yrn9x/19i41x3KK8CEUbc470zo6l/1c1084a3b8ee70f2a964cbf962a91179/homemade.jpg
-quote: Vielleicht wollte ich ihn loswerden?
-speaker: Wandeln
+image-url: /assets/images/projekte/wandeln.jpg
+quote: "This is not the first peak I will climb today!"
+speaker: wandeln
 year: 2026
-location: Ringtheater, Berlin
-published: false
+location: Berliner Ringtheater, Berlin
+slideshow: true
+published: true
 ---
 
-Was könnte mehr „home-made“ sein als ein Kind?
-Home – Heimat, Zuhause, Mutter, Umfeld.
-Ein Fixpunkt in der Frage nach Herkunft und Zugehörigkeit.
-Ein Geflecht aus Regeln und Konventionen.
-Ein Ort der Geborgenheit, vielleicht auch der Enge.
-Wie soll man sich von diesem Raum lösen bei dem Versuch, einzigartig und anders zu werden?
-Von diesem Raum, den man vielleicht gerade deswegen „Zuhause“ nennt, weil man ihn inzwischen verlassen hat; weil man dort seine Vertrauten findet, weil er einem vertraut ist.
-Ein Traumort, ein Sehnsuchtsort, ein Ort der Kindheit, der längst der Vergangenheit angehört, der Erinnerung, dem Unerreichbaren.
+Verlassene Isomatten, rostige Campingstühle, Plastikmüll. Ein sportlicher Bergsteiger in leuchtender Funktionskleidung, ein redseliger Naturwissenschaftler und ein barfüßiger Prophet mit verklärtem Blick. Und plötzlich ertönt sie: die urzeitliche Stimme des höchsten, mythischsten Gipfels Brandenburgs.
 
-Home-Made ist von Fritz Zorns autobiographischen Roman Mars inspiriert.
-Dessen Protagonist, ein junger Züricher Milliardär, beginnt in dem Moment, als er von seiner unheilbaren Krankheit erfährt, die eigene Erziehung radikal in Frage zu stellen.
-Diesem Eintauchen in seine Erinnerungen entspringt eine so präzise wie harte Kritik an seiner bürgerlichen Erziehung.
+Für ihre freche, queer-feministische Satire auf den „einsamen Bergwanderer" errichtet ein diverses Performer\*innen-Kollektiv einen raumfüllenden Pop-up-Berg. Sie setzen den imperialistischen Eroberungsphantasien der Bros dieser Welt einen humorvollen, zärtlichen und empowernden Gegenentwurf entgegen. Das Publikum taucht ein in fluide Vorstellungen von Berg, Baum, Bakterium, Wind, Tier und Mensch. Es ist eingeladen, Teil eines selbstgezüchteten Ökosystems aus Material und Klang zu werden und fluide Verbindungen künstlicher und natürlicher Materie sowie mehr-als-menschliche Kooperationen mitzuerforschen.
 
-Im Spannungsverhältnis zwischen Anziehung und Abstoßung versucht Home-Made das ambivalente Verhältnis eines Individuums zu seinem familiären und sozialen Umfeld freizulegen, von dem ausgehend es sich selbst konstruiert.
-Dabei webt die Theaterkompanie mikro-kit einige Motive aus Mars in den eigenen durch Improvisationen und Recherche inspirierten Text, stellt durch das Prisma individueller Lebenswege die Frage nach dem Konstruktionsprozess von Identität und verschränkt fiktive Figuren mit dokumentarischem Material.
+**Regie:** Magali Tosato
 
-{% include vimeoPlayer.html id='143252481' %}
+**Produktionsleitung, Idee, Bühne und Kostüme, Performance:** Larissa Jenne
 
-**Es spielen:**  
-Baptiste Coustenoble und Tomas Gonzalez
+**Performance:** Théa Etcetera, Marilyn Nova White, Yakut Dogan
 
-**Text und Regie:** Magali Tosato  
-**Text und Dramaturgie:** Lydia Dimitrow  
-**Bühne und Kostüme:** Franziska Keune  
-**Video:** Fanny Guichard  
-**Deutsche Übertitel:** Lydia Dimitrow  
+**Sound Art:** Majó Rika (Marika J. Pyrszel)
 
-Premiere am 22.09.2015 / Théâtre de Vidy, Lausanne
+**Lichtdesign:** Benjamin Dimitrow
 
-Sprache: französisch, deutsche Übertitel vorhanden
+**Assistenz Bühne und Kostüme:** Yulia Grages
 
-Fotos ©Samuel Rubio
+**Trailer:** Alexander Hector
+
+
+**Mit**
+
+Larissa Jenne, Théa Etcetera, Marilyn Nova White, Yakut Dogan
+
+**Produktion:** Larissa Jenne
+
+Gefördert durch die Senatsverwaltung für Kultur und Gesellschaftlichen Zusammenhalt.
+
+
+Premiere am 17. September 2026 / Berliner Ringtheater, Berlin
+
+Sprache: nonverbal, Deutsch, Englisch
+
+Foto ©Benjamin Dimitrow

@@ -5,9 +5,9 @@ ref: pr-trafique
 image-url: https://images.ctfassets.net/mhi86m0yrn9x/3byZs53HXeyZywDwTGvKut/00deba868a883f2982968b106e7992ef/trafique.jpeg
 quote: Rien ne m'excite plus. 
 speaker: Trafiqué Désir
-year: 2025
+year: 2024
 location: Projet itinérant
-published:
+published: true
 ---
 
 Construit autour d'un récit d'autofiction, « Trafiqué Désir » est un solo qui mêle des éléments burlesques, absurdes et inspirés du drag. En tournée dans des bars de quartier et des lieux alternatifs, il invite un public non-initié à participer activement à une expérience artistique, créative et collective. 
@@ -36,3 +36,6 @@ Hélisenne Lestringant
 **Production:** Hélisenne Lestringant & compagnie mikro-kit
 
 **Langues:** Anglais, allemand
+
+
+Première le 24 février 2024 / Donna Bar, Berlin

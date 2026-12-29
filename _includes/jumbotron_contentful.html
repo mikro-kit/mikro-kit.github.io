@@ -1,6 +1,6 @@
 <div class="section__title">
   <div class="turbotron">
-    {% assign projects = site.projects | where: "lang", page.lang | sort: "year" | reverse %}
+    {% assign projects = site.projects | where: "lang", page.lang | where: "slideshow", true | sort: "year" | reverse %}
 
     {% assign width = projects.size | plus:'1' | times:100 %}
 

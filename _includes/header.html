@@ -24,7 +24,7 @@
   <nav class="js-drawer-container drawer__container">
     <div class="drawer__logo">
       <div class="js-menu-hide"><i class="material-icons drawer__button-close">close</i></div>
-      <a class="site-title" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
+      <a class="site-title" href="/{{ page.lang | default: 'fr' }}/">{{ site.title | escape }}</a>
     </div>
     <div class="drawer__content">
 
@@ -48,7 +48,7 @@
           {% continue %}
         {% endcase %}
 
-        <a href="{{ item.side-url }}" class="drawer__menu-item" data-page="{{page.url}}">{{ item.title[page.lang] | downcase }}</a>
+        <a href="/{{ page.lang | default: 'fr' }}{{ item.side-url }}" class="drawer__menu-item" data-page="{{page.url}}">{{ item.title[page.lang] | downcase }}</a>
       {% endfor %}
     </div>
   </nav>

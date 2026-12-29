@@ -33,7 +33,7 @@
         </div>
         <div class="col-4">
           <div class="project-card__content">
-            <h3 class="project-card__title">{{ project.title }}</h3>
+            <h3 class="project-card__title">{{ project.title | replace: "/", "/<wbr>" }}</h3>
             <p class="project-card__meta"><span class="project-card__meta-year">{{ project.year }}</span>–<span class="project-card__meta-location">{{ project.location }}</span></p>
             {{ project.excerpt }}
           </div>

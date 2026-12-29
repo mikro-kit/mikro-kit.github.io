@@ -13,6 +13,9 @@
 
   &-slide {
     display: block;
+    flex: 1 1 0; // alle Slides gleich breit, auch ohne Bild; sonst verrutschen die folgenden
+    min-width: 0;
+    overflow: hidden;
     position: static;
     top: 0;
   }
@@ -26,15 +29,15 @@
     position: static;
     width: 100vw;
 
+    // Fuellend zuschneiden: extern verlinkte Bilder kommen nicht passend
+    // zugeschnitten an (anders als bei Contentful).
     img {
+      display: block;
+      height: 100vh;
       max-height: none;
-      max-width: 100%;
+      max-width: none;
+      object-fit: cover;
       width: 100vw;
-
-      @media screen and (min-aspect-ratio: 1/1) {
-        max-height: 100%;
-        max-width: none;
-      }
     }
   }
 
