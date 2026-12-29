@@ -7,6 +7,7 @@ quote: Vielleicht wollte ich ihn loswerden?
 speaker: Wandeln
 year: 2026
 location: Ringtheater, Berlin
+published: false
 ---
 
 Was könnte mehr „home-made“ sein als ein Kind?
